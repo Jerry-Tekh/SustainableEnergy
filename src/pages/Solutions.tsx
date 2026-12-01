@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { ArrowDown, ArrowRight, BatteryCharging, CircleHelp, Leaf, Sun, Waves, Wind, Zap } from 'lucide-react'
 import { Link } from 'react-router-dom'
+import RevealSection from '../components/RevealSection'
 import corn from '../../corn-jukebox-bg-removed.png'
 import styles from './Solutions.module.css'
 
@@ -22,7 +23,7 @@ const steps = [
 export default function Solutions() {
   return (
     <>
-      <section className={`${styles.hero} page-width`}>
+      <RevealSection className={`${styles.hero} page-width`}>
         <div className={styles.heroCopy}>
           <span className="eyebrow">Solutions, made practical</span>
           <h1>Many sources.<br /><span>One thoughtful plan.</span></h1>
@@ -30,13 +31,11 @@ export default function Solutions() {
           <a className="button" href="#energy-options">Explore energy options <ArrowDown size={15} /></a>
         </div>
         <div className={styles.heroArt}>
-          <div className={styles.artPanel} />
           <img src={corn} alt="Golden corn and green leaves" />
-          <span className={styles.artLabel}><span /> CLEAN ENERGY, GROUNDED IN PLACE</span>
         </div>
-      </section>
+      </RevealSection>
 
-      <section id="energy-options" className={`${styles.options} page-width`}>
+      <RevealSection id="energy-options" className={`${styles.options} page-width`}>
         <div className={styles.sectionIntro}>
           <span className="eyebrow">A useful energy toolkit</span>
           <h2 className="section-heading">Start with the need.<br />Choose the right tool.</h2>
@@ -59,9 +58,9 @@ export default function Solutions() {
             </motion.article>
           ))}
         </div>
-      </section>
+      </RevealSection>
 
-      <section className={styles.process}>
+      <RevealSection className={styles.process}>
         <div className={`${styles.processInner} page-width`}>
           <div className={styles.processHeading}>
             <span className="eyebrow">From question to next step</span>
@@ -79,9 +78,9 @@ export default function Solutions() {
             ))}
           </div>
         </div>
-      </section>
+      </RevealSection>
 
-      <section className={`${styles.faq} page-width`}>
+      <RevealSection className={`${styles.faq} page-width`}>
         <div>
           <span className="eyebrow">A few good questions</span>
           <h2 className="section-heading">Before you get started.</h2>
@@ -101,7 +100,7 @@ export default function Solutions() {
             <p>Set a baseline and boundary, track actual energy use and generation over time, and state the emissions factors and assumptions used. See our <Link to="/impact">impact approach</Link> for more.</p>
           </details>
         </div>
-      </section>
+      </RevealSection>
     </>
   )
 }

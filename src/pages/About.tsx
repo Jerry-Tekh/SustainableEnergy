@@ -1,7 +1,8 @@
 import { motion } from 'framer-motion'
 import { ArrowRight, Compass, HeartHandshake, Leaf, Sparkles } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import tomatoes from '../../leave1-jukebox-bg-removed.png'
+import RevealSection from '../components/RevealSection'
+import tomatoes from '../../fruit1-jukebox-bg-removed.png'
 import styles from './About.module.css'
 
 const values = [
@@ -13,7 +14,7 @@ const values = [
 export default function About() {
   return (
     <>
-      <section className={`${styles.hero} page-width`}>
+      <RevealSection className={`${styles.hero} page-width`}>
         <div className={styles.heroCopy}>
           <span className="eyebrow">A little about us</span>
           <h1>Good energy is<br /><span>grown together.</span></h1>
@@ -21,13 +22,11 @@ export default function About() {
           <Link className="button" to="/contact">Come say hello <ArrowRight size={15} /></Link>
         </div>
         <div className={styles.heroArt}>
-          <div className={styles.artPanel} />
           <img src={tomatoes} alt="Green and ripe tomatoes on a vine" />
-          <span className={styles.artLabel}>GROW LOCAL. THINK LONG-TERM.</span>
         </div>
-      </section>
+      </RevealSection>
 
-      <section className={styles.story}>
+      <RevealSection className={styles.story}>
         <div className={`${styles.storyInner} page-width`}>
           <div className={styles.storyLabel}><span className="eyebrow">Our point of view</span><span>01 — The story</span></div>
           <div className={styles.storyCopy}>
@@ -37,9 +36,9 @@ export default function About() {
             <Link className="arrow-link" to="/solutions">See what we believe in <ArrowRight size={15} /></Link>
           </div>
         </div>
-      </section>
+      </RevealSection>
 
-      <section className={`${styles.values} page-width`}>
+      <RevealSection className={`${styles.values} page-width`}>
         <div className={styles.valuesIntro}><span className="eyebrow">What guides us</span><h2 className="section-heading">Grounded in good<br />work and good intent.</h2></div>
         <div className={styles.valueGrid}>
           {values.map(({ icon: Icon, title, text }, index) => (
@@ -57,13 +56,13 @@ export default function About() {
             </motion.article>
           ))}
         </div>
-      </section>
+      </RevealSection>
 
-      <section className={`${styles.closing} page-width`}>
+      <RevealSection className={`${styles.closing} page-width`}>
         <div className={styles.closingIcon}><Leaf size={20} /></div>
         <div><span>ROOTED IN THE PRESENT, GROWING INTO WHAT’S NEXT</span><h2>There’s room for everyone in a better energy future.</h2></div>
         <Link className="button button--lime" to="/contact">Let’s make a start <ArrowRight size={15} /></Link>
-      </section>
+      </RevealSection>
     </>
   )
 }

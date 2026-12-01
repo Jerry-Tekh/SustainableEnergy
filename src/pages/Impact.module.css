@@ -14,7 +14,7 @@
 .heroCopy h1 {
   margin: 19px 0 0;
   font-family: var(--serif);
-  font-size: clamp(48px, 6vw, 76px);
+  font-size: clamp(58px, 6.8vw, 88px);
   font-weight: 500;
   letter-spacing: -0.08em;
   line-height: 1.01;
@@ -29,7 +29,7 @@
   max-width: 440px;
   margin: 22px 0 26px;
   color: var(--muted);
-  font-size: 18px;
+  font-size: 20px;
   line-height: 1.75;
 }
 
@@ -41,58 +41,12 @@
   overflow: hidden;
 }
 
-.heroArt::before {
-  position: absolute;
-  inset: 8% 3% 6%;
-  border: 1px solid #e0e7d7;
-  border-radius: 28px 28px 120px 28px;
-  background: linear-gradient(145deg, #eef1e4 5%, #e3ead7 65%, #f0efe2);
-  content: '';
-}
-
 .heroArt img {
   position: relative;
   z-index: 1;
   width: 94%;
   height: 420px;
   object-fit: contain;
-}
-
-.impactCycle {
-  position: absolute;
-  z-index: 2;
-  top: 24px;
-  right: 5px;
-  display: flex;
-  gap: 5px;
-  padding: 7px;
-  border: 1px solid white;
-  border-radius: 12px;
-  background: rgb(255 255 250 / 88%);
-  box-shadow: 0 10px 25px rgb(23 35 27 / 7%);
-}
-
-.impactCycle span {
-  padding: 8px 10px;
-  border-radius: 6px;
-  background: #edf1e8;
-  color: #60725a;
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.impactCycle span:nth-child(2) {
-  background: #dce8ca;
-  color: var(--green);
-}
-
-.artNote {
-  position: absolute;
-  z-index: 2;
-  bottom: 22px;
-  left: 0;
-  color: #74806e;
-  font-size: 12px;
 }
 
 .promise {
@@ -145,7 +99,7 @@
 
 .principle {
   display: flex;
-  min-height: 195px;
+  min-height: 215px;
   gap: 13px;
   padding: 19px;
   border: 1px solid #e3e7dd;
@@ -167,7 +121,7 @@
 .principle h3 {
   margin: 2px 0 0;
   font-family: var(--serif);
-  font-size: 17px;
+  font-size: 19px;
   font-weight: 700;
   letter-spacing: -0.03em;
 }
@@ -175,7 +129,7 @@
 .principle p {
   margin: 8px 0 0;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 17px;
   line-height: 1.7;
 }
 
@@ -231,7 +185,7 @@
   max-width: 470px;
   margin: 13px 0 18px;
   color: #667166;
-  font-size: 15px;
+  font-size: 18px;
   line-height: 1.75;
 }
 
@@ -248,7 +202,7 @@
   align-items: center;
   gap: 9px;
   color: #4a5e4d;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .impactCopy li svg {
@@ -303,17 +257,8 @@
     min-height: 300px;
   }
 
-  .heroArt::before {
-    inset: 7% 3% 6%;
-  }
-
   .heroArt img {
     height: 320px;
-  }
-
-  .impactCycle {
-    top: 8px;
-    right: 0;
   }
 
   .promiseInner {

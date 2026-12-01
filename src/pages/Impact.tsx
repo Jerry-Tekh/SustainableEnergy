@@ -1,7 +1,8 @@
 import { motion } from 'framer-motion'
 import { ArrowRight, BarChart3, CircleCheck, Leaf, Scale, Sprout } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import leaves from '../../leave1-jukebox-bg-removed.png'
+import RevealSection from '../components/RevealSection'
+import leaves from '../../brabuary-jukebox-bg-removed.png'
 import wheat from '../../riceleaf-jukebox-bg-removed.png'
 import styles from './Impact.module.css'
 
@@ -15,7 +16,7 @@ const principles = [
 export default function Impact() {
   return (
     <>
-      <section className={`${styles.hero} page-width`}>
+      <RevealSection className={`${styles.hero} page-width`}>
         <div className={styles.heroCopy}>
           <span className="eyebrow">Our impact, in the open</span>
           <h1>Progress you can<br /><span>see and understand.</span></h1>
@@ -23,21 +24,19 @@ export default function Impact() {
           <Link className="button" to="/contact">Talk about your goals <ArrowRight size={15} /></Link>
         </div>
         <div className={styles.heroArt}>
-          <div className={styles.impactCycle}><span>Measure</span><span>Learn</span><span>Improve</span></div>
           <img src={leaves} alt="Tomato vines with green and ripe tomatoes" />
-          <span className={styles.artNote}>Better outcomes start with honest baselines.</span>
         </div>
-      </section>
+      </RevealSection>
 
-      <section className={styles.promise}>
+      <RevealSection className={styles.promise}>
         <div className={`${styles.promiseInner} page-width`}>
           <span className="eyebrow">A practical commitment</span>
           <p>We won’t put a glossy number ahead of a truthful one.</p>
           <span>Transparent assumptions. Useful context. Room to improve.</span>
         </div>
-      </section>
+      </RevealSection>
 
-      <section className={`${styles.measure} page-width`}>
+      <RevealSection className={`${styles.measure} page-width`}>
         <div className={styles.measureIntro}>
           <span className="eyebrow">A useful way to measure</span>
           <h2 className="section-heading">Measure the work.<br />Not just the headline.</h2>
@@ -59,9 +58,9 @@ export default function Impact() {
             </motion.article>
           ))}
         </div>
-      </section>
+      </RevealSection>
 
-      <section className={`${styles.impactCard} page-width`}>
+      <RevealSection className={`${styles.impactCard} page-width`}>
         <div className={styles.impactVisual}>
           <img src={wheat} alt="Golden wheat and grains" loading="lazy" />
           <span>GROWTH, WITH GOOD ROOTS</span>
@@ -77,13 +76,13 @@ export default function Impact() {
           </ul>
           <Link className="button button--lime" to="/solutions">Explore the building blocks <ArrowRight size={15} /></Link>
         </div>
-      </section>
+      </RevealSection>
 
-      <section className={`${styles.nextStep} page-width`}>
+      <RevealSection className={`${styles.nextStep} page-width`}>
         <Leaf size={19} />
         <h2>Make your next energy decision a better-informed one.</h2>
         <Link className="arrow-link" to="/contact">Let’s get started <ArrowRight size={16} /></Link>
-      </section>
+      </RevealSection>
     </>
   )
 }

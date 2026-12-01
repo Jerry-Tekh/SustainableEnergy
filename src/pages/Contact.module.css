@@ -14,7 +14,7 @@
 .contactIntro h1 {
   margin: 20px 0 0;
   font-family: var(--serif);
-  font-size: clamp(52px, 6vw, 75px);
+  font-size: clamp(60px, 7vw, 90px);
   font-weight: 500;
   letter-spacing: -0.085em;
   line-height: 1;
@@ -29,7 +29,7 @@
   max-width: 425px;
   margin: 21px 0 0;
   color: var(--muted);
-  font-size: 18px;
+  font-size: 20px;
   line-height: 1.8;
 }
 
@@ -62,13 +62,13 @@
 }
 
 .contactNotes strong {
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .contactNotes small {
   margin-top: 4px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .formCard {
@@ -100,7 +100,7 @@
 .formCard h2 {
   margin: 16px 0 0;
   font-family: var(--serif);
-  font-size: 30px;
+  font-size: 34px;
   font-weight: 600;
   letter-spacing: -0.055em;
 }
@@ -109,7 +109,7 @@
 .success > p {
   margin: 8px 0 23px;
   color: var(--muted);
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.7;
 }
 
@@ -122,7 +122,7 @@
   display: grid;
   gap: 7px;
   color: #37473a;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
 }
 
@@ -137,7 +137,7 @@
   outline: none;
   background: #fff;
   color: var(--ink);
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 400;
 }
 
@@ -166,7 +166,7 @@
 
 .formDisclaimer {
   color: #8a9387;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.5;
 }
 
@@ -195,7 +195,7 @@
 
 .success h2 {
   max-width: 390px;
-  font-size: 36px;
+  font-size: 40px;
 }
 
 .success > p {
@@ -232,7 +232,7 @@
 .nextStepList h3 {
   margin: 0;
   font-family: var(--serif);
-  font-size: 21px;
+  font-size: 24px;
   font-weight: 700;
   letter-spacing: -0.035em;
 }
@@ -240,7 +240,7 @@
 .nextStepList p {
   margin: 7px 0 0;
   color: var(--muted);
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.7;
 }
 
@@ -268,6 +268,6 @@
   }
 
   .formCard h2 {
-    font-size: 26px;
+    font-size: 29px;
   }
 }

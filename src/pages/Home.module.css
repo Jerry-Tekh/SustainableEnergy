@@ -1,6 +1,6 @@
 .hero {
   display: grid;
-  min-height: 580px;
+  min-height: 630px;
   grid-template-columns: 0.92fr 1.08fr;
   align-items: center;
   gap: 20px;
@@ -16,7 +16,7 @@
 .heroCopy h1 {
   margin: 20px 0 0;
   font-family: var(--serif);
-  font-size: clamp(51px, 6.3vw, 82px);
+  font-size: clamp(60px, 7vw, 94px);
   font-weight: 500;
   letter-spacing: -0.085em;
   line-height: 0.99;
@@ -31,7 +31,7 @@
   max-width: 430px;
   margin: 23px 0 0;
   color: #69736a;
-  font-size: 18px;
+  font-size: 20px;
   line-height: 1.75;
 }
 
@@ -66,92 +66,26 @@
 }
 
 .heroNote strong {
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .heroNote small {
   margin-top: 3px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .heroVisual {
-  position: relative;
   display: grid;
-  min-height: 500px;
+  min-height: 560px;
   place-items: center;
 }
 
-.heroBackdrop {
-  position: absolute;
-  inset: 8% 2% 7% 5%;
-  border: 1px solid #e6e9db;
-  border-radius: 28px 28px 120px 28px;
-  background: linear-gradient(145deg, #edf0df, #e5ead7 58%, #f0efe2);
-}
-
 .heroWheat {
-  position: absolute;
-  z-index: 1;
-  top: -25px;
-  right: 1%;
-  width: 78%;
-  height: 112%;
+  width: 100%;
+  height: 100%;
+  max-height: 560px;
   object-fit: contain;
-  filter: drop-shadow(0 15px 20px rgb(52 61 24 / 8%));
-}
-
-.heroTomatoes {
-  position: absolute;
-  z-index: 2;
-  right: -2%;
-  bottom: -16px;
-  width: 48%;
-  transform: rotate(-7deg);
-  filter: drop-shadow(0 12px 15px rgb(52 61 24 / 10%));
-}
-
-.orbitCard {
-  position: absolute;
-  z-index: 3;
-  top: 52px;
-  left: 0;
-  display: grid;
-  width: 165px;
-  gap: 7px;
-  padding: 17px;
-  border: 1px solid rgb(255 255 255 / 90%);
-  border-radius: 18px;
-  background: rgb(255 255 251 / 88%);
-  box-shadow: 0 15px 45px rgb(52 61 24 / 8%);
-  backdrop-filter: blur(12px);
-}
-
-.orbitCard > span {
-  color: #7a8874;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.11em;
-}
-
-.orbitCard strong {
-  font-family: var(--serif);
-  font-size: 18px;
-  font-weight: 600;
-  letter-spacing: -0.04em;
-  line-height: 1.25;
-}
-
-.orbitCard svg {
-  color: #5c874c;
-}
-
-.visualCaption {
-  position: absolute;
-  right: 8px;
-  bottom: 10px;
-  color: #778073;
-  font-size: 12px;
 }
 
 .proofStrip {
@@ -161,7 +95,7 @@
 
 .proofInner {
   display: flex;
-  min-height: 72px;
+  min-height: 92px;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
@@ -169,20 +103,20 @@
 
 .proofInner > span:first-child {
   color: #667166;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .proofInner > span:nth-child(2) {
   color: var(--ink);
   font-family: var(--serif);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 700;
   letter-spacing: -0.025em;
 }
 
 .proofInner .arrow-link {
   white-space: nowrap;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .intro {
@@ -190,7 +124,7 @@
   grid-template-columns: 1fr 0.88fr;
   align-items: center;
   gap: 82px;
-  padding-block: 100px;
+  padding-block: 112px;
 }
 
 .introCopy .arrow-link {
@@ -226,12 +160,12 @@
 
 .seedlingText > span {
   color: #778271;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .seedlingText strong {
   font-family: var(--serif);
-  font-size: 28px;
+  font-size: 32px;
   font-weight: 600;
   letter-spacing: -0.06em;
   line-height: 1.1;
@@ -243,8 +177,53 @@
   gap: 7px;
   margin-top: 5px;
   color: var(--green);
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 700;
+}
+
+.energyRecord {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  gap: 68px;
+  padding-block: 35px 110px;
+}
+
+.recordImage {
+  display: grid;
+  min-height: 450px;
+  place-items: center;
+}
+
+.recordImage img {
+  width: 100%;
+  max-height: 480px;
+  object-fit: contain;
+}
+
+.recordCopy .section-heading {
+  max-width: 610px;
+}
+
+.recordFlow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 28px 0 22px;
+  border-block: 1px solid var(--line);
+}
+
+.recordFlow span {
+  display: grid;
+  gap: 5px;
+  padding-block: 16px;
+  color: #5e6b5c;
+  font-size: 14px;
+}
+
+.recordFlow strong {
+  color: var(--green);
+  font-size: 12px;
 }
 
 .pathways {
@@ -272,7 +251,7 @@
 
 .pathwayCard {
   position: relative;
-  min-height: 255px;
+  min-height: 285px;
   padding: 25px;
   border: 1px solid #e0e5d9;
   border-radius: 17px;
@@ -300,7 +279,7 @@
 .pathwayCard h3 {
   margin: 28px 0 0;
   font-family: var(--serif);
-  font-size: 23px;
+  font-size: 27px;
   font-weight: 600;
   letter-spacing: -0.045em;
 }
@@ -309,7 +288,7 @@
   max-width: 290px;
   margin: 10px 0 20px;
   color: var(--muted);
-  font-size: 15px;
+  font-size: 18px;
   line-height: 1.7;
 }
 
@@ -348,13 +327,6 @@
   overflow: hidden;
 }
 
-.fieldNoteImage::after {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, transparent 56%, #214f38);
-  content: '';
-}
-
 .fieldNoteImage img {
   position: absolute;
   top: -14%;
@@ -378,7 +350,7 @@
 .fieldNoteCopy h2 {
   margin: 16px 0 0;
   font-family: var(--serif);
-  font-size: clamp(35px, 4vw, 50px);
+  font-size: clamp(42px, 5vw, 60px);
   font-weight: 500;
   letter-spacing: -0.07em;
   line-height: 1.04;
@@ -387,7 +359,7 @@
 .fieldNoteCopy p {
   margin: 16px 0 22px;
   color: #d1dbd0;
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.75;
 }
 
@@ -415,7 +387,7 @@
   }
 
   .heroVisual {
-    min-height: 420px;
+    min-height: 470px;
   }
 
   .proofInner > span:first-child {
@@ -440,12 +412,12 @@
   }
 
   .heroCopy h1 {
-    font-size: clamp(50px, 14vw, 72px);
+    font-size: clamp(48px, 12vw, 70px);
   }
 
   .heroCopy > p {
     max-width: 390px;
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .heroNote {
@@ -453,50 +425,52 @@
   }
 
   .heroVisual {
-    min-height: 390px;
+    min-height: 360px;
     margin-top: -5px;
   }
 
   .heroWheat {
-    top: -26px;
-    right: 0;
-    width: 85%;
-    height: 110%;
-  }
-
-  .heroTomatoes {
-    right: -1%;
-    bottom: -12px;
-    width: 44%;
-  }
-
-  .orbitCard {
-    top: 16px;
-    left: 0;
-    width: 145px;
-    padding: 13px;
+    max-height: 380px;
   }
 
   .proofInner {
-    min-height: 70px;
+    min-height: 90px;
     flex-wrap: wrap;
     justify-content: space-between;
   }
 
   .proofInner > span:nth-child(2) {
-    max-width: 180px;
-    font-size: 14px;
+    max-width: 220px;
+    font-size: 16px;
   }
 
   .proofInner .arrow-link {
-    max-width: 160px;
+    max-width: 180px;
     white-space: normal;
   }
 
   .intro {
     grid-template-columns: 1fr;
     gap: 32px;
-    padding-block: 72px;
+    padding-block: 80px;
+  }
+
+  .energyRecord {
+    grid-template-columns: 1fr;
+    gap: 26px;
+    padding-block: 10px 80px;
+  }
+
+  .recordImage {
+    min-height: 280px;
+  }
+
+  .recordImage img {
+    max-height: 320px;
+  }
+
+  .recordFlow span {
+    font-size: 13px;
   }
 
   .seedlingPanel {
@@ -528,18 +502,14 @@
   }
 
   .fieldNoteImage {
-    min-height: 230px;
-  }
-
-  .fieldNoteImage::after {
-    background: linear-gradient(180deg, transparent 58%, #214f38);
+    min-height: 290px;
   }
 
   .fieldNoteImage img {
-    top: -38%;
-    left: 5%;
-    width: 85%;
-    height: 160%;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
   }
 
   .fieldNoteCopy {

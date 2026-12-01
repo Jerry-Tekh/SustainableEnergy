@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { FormEvent } from 'react'
 import { ArrowDownRight, ArrowRight, Check, Leaf, Mail, MessageCircle } from 'lucide-react'
+import RevealSection from '../components/RevealSection'
 import styles from './Contact.module.css'
 
 export default function Contact() {
@@ -13,7 +14,7 @@ export default function Contact() {
 
   return (
     <>
-      <section className={`${styles.contact} page-width`}>
+      <RevealSection className={`${styles.contact} page-width`}>
         <div className={styles.contactIntro}>
           <span className="eyebrow">Good things start with a conversation</span>
           <h1>Tell us what<br /><span>you’re growing.</span></h1>
@@ -69,8 +70,8 @@ export default function Contact() {
             </>
           )}
         </div>
-      </section>
-      <section className={`${styles.nextSteps} page-width`}>
+      </RevealSection>
+      <RevealSection className={`${styles.nextSteps} page-width`}>
         <div className={styles.nextIntro}>
           <span className="eyebrow">A useful place to begin</span>
           <h2 className="section-heading">Make the next decision a little clearer.</h2>
@@ -80,7 +81,7 @@ export default function Contact() {
           <article><span>02</span><div><h3>Understand your site</h3><p>Usage patterns, local resources and grid access all shape the options available.</p></div></article>
           <article><span>03</span><div><h3>Compare the trade-offs</h3><p>Look at operating needs and assumptions alongside the technology itself.</p></div></article>
         </div>
-      </section>
+      </RevealSection>
     </>
   )
 }

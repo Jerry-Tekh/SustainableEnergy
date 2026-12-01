@@ -67,7 +67,7 @@
 
 .nav > a:not(.contactButton) {
   color: #5a635b;
-  font-size: 14px;
+  font-size: 16px;
   transition: color 160ms ease;
 }
 
@@ -83,7 +83,7 @@
 .contactButton {
   min-height: 42px;
   padding-inline: 17px;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .menuToggle {
@@ -118,7 +118,7 @@
 .footerBrand p {
   margin: 14px 0 0;
   color: #b7c5b7;
-  font-size: 15px;
+  font-size: 16px;
 }
 
 .footerLinks {
@@ -135,7 +135,7 @@
 .footerLinks a,
 .footerLabel {
   color: #d0dace;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .footerLinks a:hover {
@@ -145,7 +145,7 @@
 .footerLabel {
   margin-bottom: 5px;
   color: #91a797;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -160,7 +160,7 @@
   border: 1px solid #59705f;
   border-radius: 999px;
   color: #eff5e5;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .footerCta:hover {
@@ -174,7 +174,7 @@
   justify-content: space-between;
   border-top: 1px solid rgb(255 255 255 / 13%);
   color: #a7b6a8;
-  font-size: 12px;
+  font-size: 13px;
 }
 
 @media (max-width: 760px) {

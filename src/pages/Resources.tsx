@@ -1,7 +1,8 @@
 import { useState } from 'react'
-import { ArrowDownRight, ArrowUpRight, BookOpen, ChartNoAxesCombined, FileText, Sprout } from 'lucide-react'
+import { ArrowDownRight, ArrowUpRight, ChartNoAxesCombined, FileText, Sprout } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import wheat from '../../brabuary-jukebox-bg-removed.png'
+import RevealSection from '../components/RevealSection'
+import wheat from '../../riceleaf-jukebox-bg-removed.png'
 import styles from './Resources.module.css'
 
 type ResourceKind = 'Research' | 'Data' | 'Guide'
@@ -67,20 +68,18 @@ export default function Resources() {
 
   return (
     <>
-      <section className={`${styles.hero} page-width`}>
+      <RevealSection className={`${styles.hero} page-width`}>
         <div className={styles.heroCopy}>
           <span className="eyebrow">Field notes & useful reading</span>
           <h1>Good questions<br /><span>make better energy.</span></h1>
           <p>Research, data and plain-language starting points for everyone building a cleaner energy future.</p>
         </div>
         <div className={styles.heroArt}>
-          <div className={styles.artPanel} />
           <img src={wheat} alt="Golden wheat, a symbol of sustainable growing" />
-          <div className={styles.heroBadge}><BookOpen size={16} /><span>LEARN, THEN GROW</span></div>
         </div>
-      </section>
+      </RevealSection>
 
-      <section className={`${styles.library} page-width`}>
+      <RevealSection className={`${styles.library} page-width`}>
         <div className={styles.libraryTop}>
           <div><span className="eyebrow">The reading room</span><h2 className="section-heading">A little more context.</h2></div>
           <p>We start with primary sources and make space for the details behind the headline.</p>
@@ -129,8 +128,8 @@ export default function Resources() {
           })}
         </div>
         <p className={styles.disclaimer}>External research is linked to its original publisher. Summaries are for orientation; consult the source for full methods, assumptions and findings.</p>
-      </section>
-      <section className={`${styles.readingGuide} page-width`}>
+      </RevealSection>
+      <RevealSection className={`${styles.readingGuide} page-width`}>
         <div className={styles.guideIntro}>
           <span className="eyebrow">Read with a little care</span>
           <h2 className="section-heading">A useful source is only the beginning.</h2>
@@ -142,7 +141,7 @@ export default function Resources() {
           <article><span>02</span><div><h3>Follow the method</h3><p>Look for the boundary, assumptions and whether a number describes measured results or a future projection.</p></div></article>
           <article><span>03</span><div><h3>Compare like with like</h3><p>Region, technology, time period and units all matter. Keep the context with the figure when you share it.</p></div></article>
         </div>
-      </section>
+      </RevealSection>
     </>
   )
 }

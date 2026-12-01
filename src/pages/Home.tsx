@@ -2,7 +2,8 @@ import { motion } from 'framer-motion'
 import type { Variants } from 'framer-motion'
 import { ArrowRight, BatteryCharging, Leaf, Sun, Wind } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import wheat from '../../brabuary-jukebox-bg-removed.png'
+import RevealSection from '../components/RevealSection'
+import wheat from '../../leave1-jukebox-bg-removed.png'
 import tomatoes from '../../fruit1-jukebox-bg-removed.png'
 import seedling from '../../plantgrow-jukebox-bg-removed.png'
 import styles from './Home.module.css'
@@ -21,7 +22,7 @@ const pathways = [
 export default function Home() {
   return (
     <>
-      <section className={`${styles.hero} page-width`}>
+      <RevealSection className={`${styles.hero} page-width`}>
         <div className={styles.heroCopy}>
           <span className="eyebrow">A brighter kind of energy</span>
           <h1>Good energy<br /><span>grows from here.</span></h1>
@@ -35,24 +36,20 @@ export default function Home() {
             <span><strong>Rooted in real life</strong><small>Practical plans. Measurable progress.</small></span>
           </div>
         </div>
-        <div className={styles.heroVisual} aria-label="Wheat and fresh produce, representing a living energy system">
-          <div className={styles.heroBackdrop} />
+        <div className={styles.heroVisual}>
           <img className={styles.heroWheat} src={wheat} alt="Golden wheat stalks" />
-          <img className={styles.heroTomatoes} src={tomatoes} alt="Tomatoes growing on the vine" />
-          <div className={styles.orbitCard}><span>ENERGY, IN BALANCE</span><strong>People + planet<br />+ possibility</strong><Leaf size={20} /></div>
-          <span className={styles.visualCaption}>A better future is something we grow together.</span>
         </div>
-      </section>
+      </RevealSection>
 
-      <section className={styles.proofStrip}>
+      <RevealSection className={styles.proofStrip}>
         <div className={`${styles.proofInner} page-width`}>
           <span>Good energy is more than what powers us.</span>
           <span>It’s how we make it, share it and keep it working.</span>
           <Link className="arrow-link" to="/impact">Our approach to impact <ArrowRight size={15} /></Link>
         </div>
-      </section>
+      </RevealSection>
 
-      <section className={`${styles.intro} page-width`}>
+      <RevealSection className={`${styles.intro} page-width`}>
         <motion.div className={styles.introCopy} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.25 }} variants={reveal}>
           <span className="eyebrow">A system that works together</span>
           <h2 className="section-heading">A lighter footprint.<br />A stronger foundation.</h2>
@@ -63,9 +60,26 @@ export default function Home() {
           <div className={styles.seedlingText}><span>Start with what’s already there</span><strong>Good decisions<br />take root.</strong><Link to="/solutions">Find your starting point <ArrowRight size={15} /></Link></div>
           <img src={seedling} alt="A new green seedling growing from soil" loading="lazy" />
         </div>
-      </section>
+      </RevealSection>
 
-      <section className={styles.pathways}>
+      <RevealSection className={`${styles.energyRecord} page-width`}>
+        <div className={styles.recordImage}>
+          <img src={tomatoes} alt="Tomatoes growing on the vine" loading="lazy" />
+        </div>
+        <div className={styles.recordCopy}>
+          <span className="eyebrow">Every record begins with its source</span>
+          <h2 className="section-heading">Know where your energy comes from—and where it goes.</h2>
+          <p className="section-copy">A useful energy picture connects generation, storage and everyday use. That makes it easier to see the choices available and the trade-offs worth considering.</p>
+          <div className={styles.recordFlow}>
+            <span><strong>01</strong> Generate</span>
+            <span><strong>02</strong> Store</span>
+            <span><strong>03</strong> Use</span>
+          </div>
+          <Link className="arrow-link" to="/impact">See how to measure progress <ArrowRight size={16} /></Link>
+        </div>
+      </RevealSection>
+
+      <RevealSection className={styles.pathways}>
         <div className={`${styles.pathwaysInner} page-width`}>
           <div className={styles.pathwaysHeading}>
             <div><span className="eyebrow">The building blocks</span><h2 className="section-heading">A good plan has<br />more than one source.</h2></div>
@@ -83,9 +97,9 @@ export default function Home() {
             ))}
           </div>
         </div>
-      </section>
+      </RevealSection>
 
-      <section className={`${styles.fieldNote} page-width`}>
+      <RevealSection className={`${styles.fieldNote} page-width`}>
         <div className={styles.fieldNoteImage}><img src={wheat} alt="" loading="lazy" /></div>
         <div className={styles.fieldNoteCopy}>
           <span className="eyebrow">The bigger picture</span>
@@ -94,7 +108,7 @@ export default function Home() {
           <Link className="button button--lime" to="/resources">Read the field notes <ArrowRight size={15} /></Link>
         </div>
         <span className={styles.fieldNoteTag}><Leaf size={14} /> GROWING WITH PURPOSE</span>
-      </section>
+      </RevealSection>
     </>
   )
 }

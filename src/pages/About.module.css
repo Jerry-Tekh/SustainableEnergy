@@ -14,7 +14,7 @@
 .heroCopy h1 {
   margin: 20px 0 0;
   font-family: var(--serif);
-  font-size: clamp(50px, 6.2vw, 78px);
+  font-size: clamp(58px, 6.8vw, 88px);
   font-weight: 500;
   letter-spacing: -0.082em;
   line-height: 1;
@@ -29,7 +29,7 @@
   max-width: 440px;
   margin: 21px 0 25px;
   color: var(--muted);
-  font-size: 18px;
+  font-size: 20px;
   line-height: 1.75;
 }
 
@@ -41,34 +41,12 @@
   overflow: hidden;
 }
 
-.artPanel {
-  position: absolute;
-  inset: 7% 3% 7%;
-  border: 1px solid #e1e7d8;
-  border-radius: 28px 28px 120px 28px;
-  background: linear-gradient(145deg, #eef1e4 5%, #e3ead7 65%, #f0efe2);
-}
-
 .heroArt img {
   position: relative;
   width: 115%;
   height: 390px;
   object-fit: contain;
   transform: rotate(-8deg) scale(1.03);
-}
-
-.artLabel {
-  position: absolute;
-  bottom: 27px;
-  left: 2px;
-  padding: 10px 14px;
-  border: 1px solid white;
-  border-radius: 999px;
-  background: rgb(255 255 250 / 88%);
-  color: #65735f;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
 }
 
 .story {
@@ -97,7 +75,7 @@
   max-width: 620px;
   margin: 0;
   font-family: var(--serif);
-  font-size: clamp(31px, 4vw, 45px);
+  font-size: clamp(38px, 4.7vw, 56px);
   font-weight: 500;
   letter-spacing: -0.06em;
   line-height: 1.13;
@@ -107,7 +85,7 @@
   max-width: 620px;
   margin: 17px 0 0;
   color: #657066;
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.8;
 }
 
@@ -154,7 +132,7 @@
 .valueCard h3 {
   margin: 15px 0 0;
   font-family: var(--serif);
-  font-size: 18px;
+  font-size: 21px;
   font-weight: 700;
   letter-spacing: -0.03em;
 }
@@ -162,7 +140,7 @@
 .valueCard p {
   margin: 7px 0 0;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 17px;
   line-height: 1.7;
 }
 
