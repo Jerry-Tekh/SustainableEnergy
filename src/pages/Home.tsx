@@ -1,9 +1,9 @@
 import { motion } from 'framer-motion'
 import type { Variants } from 'framer-motion'
-import { ArrowRight, BatteryCharging, Building2, House, Leaf, Sprout, Sun, Wind } from 'lucide-react'
+import { ArrowRight, BatteryCharging, Building2, House, Sprout, Sun, Wind } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import RevealSection from '../components/RevealSection'
-import wheat from '../../leave1-jukebox-bg-removed.png'
+import greenEnergy from '../../greenEnergy.png'
 import tomatoes from '../../fruit1-jukebox-bg-removed.png'
 import seedling from '../../plantgrow-jukebox-bg-removed.png'
 import styles from './Home.module.css'
@@ -28,22 +28,17 @@ const settings = [
 export default function Home() {
   return (
     <>
-      <RevealSection className={`${styles.hero} page-width`}>
-        <div className={styles.heroCopy}>
-          <span className="eyebrow">A brighter kind of energy</span>
-          <h1>Sustainable energy<br /><span>never out of sight.</span></h1>
-          <p>Know where your energy comes from, what it powers, and where a cleaner choice can start.</p>
-          <div className={styles.heroActions}>
-            <Link className="button" to="/solutions">Explore solutions <ArrowRight size={16} /></Link>
-            <Link className="arrow-link" to="/about">Get to know us <ArrowRight size={16} /></Link>
+      <RevealSection className={styles.hero}>
+        <img className={styles.heroImage} src={greenEnergy} alt="" aria-hidden="true" />
+        <div className={styles.heroContent}>
+          <div className={styles.heroCopy}>
+            <h1><span>Safe,</span><strong>Clean &amp;</strong><strong>Renewable</strong></h1>
+            <p>Bring clean power, efficient use and practical planning together for the places where people live, work and grow.</p>
+            <div className={styles.heroActions}>
+              <Link className={styles.heroPrimary} to="/solutions">Explore solutions <ArrowRight size={16} /></Link>
+              <Link className={styles.heroSecondary} to="/impact">Our approach <ArrowRight size={16} /></Link>
+            </div>
           </div>
-          <div className={styles.heroNote}>
-            <span className={styles.noteIcon}><Leaf size={16} /></span>
-            <span><strong>Rooted in real life</strong><small>Practical plans. Measurable progress.</small></span>
-          </div>
-        </div>
-        <div className={styles.heroVisual}>
-          <img className={styles.heroWheat} src={wheat} alt="Golden wheat stalks" />
         </div>
       </RevealSection>
 

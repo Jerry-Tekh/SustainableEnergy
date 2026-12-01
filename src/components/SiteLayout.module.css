@@ -18,6 +18,18 @@
   font-weight: 700;
 }
 
+.announcementHome {
+  position: relative;
+  z-index: 21;
+  border-bottom: 1px solid rgb(255 255 255 / 24%);
+  background: transparent;
+  color: rgb(255 255 255 / 88%);
+}
+
+.announcementHome a {
+  color: white;
+}
+
 .header {
   position: sticky;
   z-index: 20;
@@ -25,6 +37,74 @@
   border-bottom: 1px solid rgb(33 55 38 / 7%);
   background: rgb(250 250 246 / 94%);
   backdrop-filter: blur(18px);
+}
+
+.headerHome {
+  border-bottom-color: rgb(255 255 255 / 24%);
+  background: transparent;
+  color: white;
+  backdrop-filter: none;
+}
+
+.headerHome .brand {
+  color: white;
+}
+
+.headerHome .brandMark {
+  background: rgb(255 255 255 / 16%);
+  color: white;
+}
+
+.headerHome .nav > a:not(.contactButton) {
+  color: rgb(255 255 255 / 90%);
+}
+
+.headerHome .nav > a:not(.contactButton):hover,
+.headerHome .nav > .activeLink {
+  color: white;
+}
+
+.headerHome .contactButton {
+  background: white;
+  color: var(--green);
+}
+
+.headerHome .menuToggle {
+  color: white;
+}
+
+.headerHomeScrolled {
+  border-bottom-color: rgb(33 55 38 / 7%);
+  background: rgb(250 250 246 / 96%);
+  color: var(--ink);
+  backdrop-filter: blur(18px);
+}
+
+.headerHomeScrolled .brand {
+  color: var(--ink);
+}
+
+.headerHomeScrolled .brandMark {
+  background: var(--green);
+  color: white;
+}
+
+.headerHomeScrolled .nav > a:not(.contactButton) {
+  color: #5a635b;
+}
+
+.headerHomeScrolled .nav > a:not(.contactButton):hover,
+.headerHomeScrolled .nav > .activeLink {
+  color: var(--green);
+}
+
+.headerHomeScrolled .contactButton {
+  background: var(--green);
+  color: white;
+}
+
+.headerHomeScrolled .menuToggle {
+  color: var(--ink);
 }
 
 .navbar {
@@ -200,6 +280,24 @@
     padding: 10px 24px 20px;
     border-bottom: 1px solid var(--line);
     background: #fafaf6;
+  }
+
+  .headerHome .nav {
+    border-bottom-color: rgb(255 255 255 / 20%);
+    background: rgb(16 60 69 / 96%);
+  }
+
+  .headerHome .nav > a:not(.contactButton) {
+    color: white;
+  }
+
+  .headerHomeScrolled .nav {
+    border-bottom-color: var(--line);
+    background: #fafaf6;
+  }
+
+  .headerHomeScrolled .nav > a:not(.contactButton) {
+    color: #5a635b;
   }
 
   .navOpen {
