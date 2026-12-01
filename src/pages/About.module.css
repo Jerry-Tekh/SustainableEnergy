@@ -1,0 +1,276 @@
+.hero {
+  display: grid;
+  min-height: 450px;
+  grid-template-columns: 1fr 0.95fr;
+  align-items: center;
+  gap: 20px;
+  padding-block: 35px 42px;
+}
+
+.heroCopy {
+  padding-left: 24px;
+}
+
+.heroCopy h1 {
+  margin: 20px 0 0;
+  font-family: var(--serif);
+  font-size: clamp(50px, 6.2vw, 78px);
+  font-weight: 500;
+  letter-spacing: -0.082em;
+  line-height: 1;
+}
+
+.heroCopy h1 span {
+  color: #788276;
+  font-weight: 400;
+}
+
+.heroCopy p {
+  max-width: 440px;
+  margin: 21px 0 25px;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.75;
+}
+
+.heroArt {
+  position: relative;
+  display: grid;
+  min-height: 400px;
+  place-items: center;
+  overflow: hidden;
+}
+
+.artPanel {
+  position: absolute;
+  inset: 7% 3% 7%;
+  border: 1px solid #e1e7d8;
+  border-radius: 28px 28px 120px 28px;
+  background: linear-gradient(145deg, #eef1e4 5%, #e3ead7 65%, #f0efe2);
+}
+
+.heroArt img {
+  position: relative;
+  width: 115%;
+  height: 390px;
+  object-fit: contain;
+  transform: rotate(-8deg) scale(1.03);
+}
+
+.artLabel {
+  position: absolute;
+  bottom: 27px;
+  left: 2px;
+  padding: 10px 14px;
+  border: 1px solid white;
+  border-radius: 999px;
+  background: rgb(255 255 250 / 88%);
+  color: #65735f;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.story {
+  padding-block: 83px;
+  background: #edf0e7;
+}
+
+.storyInner {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  gap: 78px;
+}
+
+.storyLabel {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.storyLabel > span:last-child {
+  color: #899385;
+  font-size: 12px;
+}
+
+.storyCopy h2 {
+  max-width: 620px;
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(31px, 4vw, 45px);
+  font-weight: 500;
+  letter-spacing: -0.06em;
+  line-height: 1.13;
+}
+
+.storyCopy p {
+  max-width: 620px;
+  margin: 17px 0 0;
+  color: #657066;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.storyCopy .arrow-link {
+  margin-top: 24px;
+}
+
+.values {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 65px;
+  padding-block: 90px;
+}
+
+.valueGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+
+.valueCard {
+  min-height: 180px;
+  padding: 19px;
+  border: 1px solid #e3e7dd;
+  border-radius: 15px;
+  background: #fbfcf8;
+}
+
+.valueCard:last-child {
+  grid-column: 1 / -1;
+  min-height: 155px;
+}
+
+.valueCard > span {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border-radius: 11px;
+  background: #e8eedc;
+  color: var(--green);
+}
+
+.valueCard h3 {
+  margin: 15px 0 0;
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.valueCard p {
+  margin: 7px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.closing {
+  display: flex;
+  min-height: 200px;
+  align-items: center;
+  gap: 23px;
+  padding: 28px 32px;
+  border-radius: 20px;
+  background: #214f38;
+  color: white;
+}
+
+.closingIcon {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: #d3ec8b;
+  color: var(--green);
+}
+
+.closing > div:nth-child(2) {
+  margin-right: auto;
+}
+
+.closing > div:nth-child(2) > span {
+  color: #b6c8b3;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.closing h2 {
+  max-width: 520px;
+  margin: 9px 0 0;
+  font-family: var(--serif);
+  font-size: clamp(26px, 3.2vw, 36px);
+  font-weight: 500;
+  letter-spacing: -0.05em;
+  line-height: 1.15;
+}
+
+@media (max-width: 760px) {
+  .heroCopy {
+    padding-left: 0;
+  }
+
+  .storyInner,
+  .values {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .storyLabel {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding-top: 44px;
+  }
+
+  .heroArt {
+    min-height: 290px;
+  }
+
+  .heroArt img {
+    height: 320px;
+  }
+
+  .story {
+    padding-block: 60px;
+  }
+
+  .values {
+    padding-block: 65px;
+  }
+
+  .valueGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .valueCard,
+  .valueCard:last-child {
+    grid-column: auto;
+    min-height: 150px;
+  }
+
+  .closing {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 25px;
+  }
+
+  .closing > div:nth-child(2) {
+    width: calc(100% - 60px);
+  }
+
+  .closing .button {
+    margin-left: 58px;
+  }
+}

@@ -1,0 +1,273 @@
+.contact {
+  display: grid;
+  min-height: 640px;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: start;
+  gap: 80px;
+  padding-block: 80px 20px;
+}
+
+.contactIntro {
+  padding: 16px 0 0 20px;
+}
+
+.contactIntro h1 {
+  margin: 20px 0 0;
+  font-family: var(--serif);
+  font-size: clamp(52px, 6vw, 75px);
+  font-weight: 500;
+  letter-spacing: -0.085em;
+  line-height: 1;
+}
+
+.contactIntro h1 span {
+  color: #788276;
+  font-weight: 400;
+}
+
+.contactIntro > p {
+  max-width: 425px;
+  margin: 21px 0 0;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.contactNotes {
+  display: grid;
+  gap: 18px;
+  margin: 36px 0 28px;
+}
+
+.contactNotes > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.noteIcon {
+  display: grid;
+  width: 37px;
+  height: 37px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: #e7eddc;
+  color: var(--green);
+}
+
+.contactNotes strong,
+.contactNotes small {
+  display: block;
+}
+
+.contactNotes strong {
+  font-size: 14px;
+}
+
+.contactNotes small {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.formCard {
+  padding: 32px;
+  border: 1px solid #e3e7dd;
+  border-radius: 19px;
+  background: #fbfcf8;
+  box-shadow: 0 15px 40px rgb(34 50 35 / 4%);
+  scroll-margin-top: 110px;
+}
+
+.formHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #69805f;
+}
+
+.formHeading > span {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.formHeading svg {
+  color: #809477;
+}
+
+.formCard h2 {
+  margin: 16px 0 0;
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: -0.055em;
+}
+
+.formCard > p,
+.success > p {
+  margin: 8px 0 23px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.formCard form {
+  display: grid;
+  gap: 15px;
+}
+
+.formCard label {
+  display: grid;
+  gap: 7px;
+  color: #37473a;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.formCard input,
+.formCard select,
+.formCard textarea {
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 14px;
+  border: 1px solid #dfe5da;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.formCard textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.formCard input::placeholder,
+.formCard textarea::placeholder,
+.formCard select:invalid {
+  color: #9aa396;
+}
+
+.formCard input:focus,
+.formCard select:focus,
+.formCard textarea:focus {
+  border-color: #839b6d;
+  box-shadow: 0 0 0 3px rgb(131 155 109 / 12%);
+}
+
+.formCard form .button {
+  width: max-content;
+  margin-top: 3px;
+}
+
+.formDisclaimer {
+  color: #8a9387;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.success {
+  display: flex;
+  min-height: 465px;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.successIcon {
+  display: grid;
+  width: 50px;
+  height: 50px;
+  margin-bottom: 20px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e3edd6;
+  color: var(--green);
+}
+
+.success .eyebrow {
+  margin-bottom: 2px;
+}
+
+.success h2 {
+  max-width: 390px;
+  font-size: 36px;
+}
+
+.success > p {
+  max-width: 440px;
+  margin-bottom: 23px;
+}
+
+.nextSteps {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 64px;
+  padding-block: 78px 10px;
+}
+
+.nextStepList {
+  border-top: 1px solid var(--line);
+}
+
+.nextStepList article {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  gap: 16px;
+  padding: 18px 3px;
+  border-bottom: 1px solid var(--line);
+}
+
+.nextStepList article > span {
+  padding-top: 3px;
+  color: #718067;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.nextStepList h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.nextStepList p {
+  margin: 7px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+@media (max-width: 760px) {
+  .contact {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    padding-block: 60px 0;
+  }
+
+  .contactIntro {
+    padding-left: 0;
+  }
+
+  .nextSteps {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding-block: 60px 0;
+  }
+}
+
+@media (max-width: 500px) {
+  .formCard {
+    padding: 23px 19px;
+  }
+
+  .formCard h2 {
+    font-size: 26px;
+  }
+}
