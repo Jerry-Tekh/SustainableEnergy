@@ -9,29 +9,6 @@
   padding-block: 35px 48px;
 }
 
-.hero::after {
-  position: absolute;
-  z-index: 0;
-  top: 63%;
-  left: 50%;
-  width: 100vw;
-  overflow: hidden;
-  color: #dce3d3;
-  content: 'POWER FROM PLACE';
-  font-family: var(--serif);
-  font-size: clamp(48px, 10.5vw, 156px);
-  font-weight: 900;
-  letter-spacing: -0.06em;
-  line-height: 1;
-  text-align: center;
-  -webkit-text-stroke: 2.5px currentColor;
-  text-shadow: 6px 6px 0 rgba(33, 79, 56, 0.16);
-  transform: translate(-50%, -50%) scaleX(1.12);
-  white-space: nowrap;
-  pointer-events: none;
-  user-select: none;
-}
-
 .heroCopy {
   position: relative;
   z-index: 1;
@@ -68,19 +45,22 @@
 
 .heroArt {
   position: relative;
-  z-index: 2;
+  z-index: 0;
   isolation: isolate;
   display: grid;
   min-height: 400px;
   place-items: center;
+  overflow: visible;
 }
 
 .heroArt img {
   position: relative;
   z-index: 1;
-  width: 92%;
-  height: 430px;
+  width: 100%;
+  max-width: none;
+  height: 480px;
   object-fit: contain;
+  transform: scale(1.1);
 }
 
 .checklist {
@@ -328,13 +308,6 @@
 }
 
 @media (max-width: 560px) {
-  .hero::after {
-    top: 65%;
-    font-size: clamp(32px, 9.5vw, 46px);
-    -webkit-text-stroke-width: 1.5px;
-    text-shadow: 3px 3px 0 rgba(33, 79, 56, 0.12);
-  }
-
   .hero {
     min-height: auto;
     grid-template-columns: 1fr;
@@ -355,7 +328,7 @@
     width: min(440px, calc(100vw - 48px));
     height: auto;
     max-width: none;
-    transform: translate(-50%, -50%) scale(1.04);
+    transform: translate(-50%, -50%) scale(1.18);
   }
 
   .options {

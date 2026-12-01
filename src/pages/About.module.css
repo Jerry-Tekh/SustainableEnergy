@@ -9,29 +9,6 @@
   padding-block: 35px 42px;
 }
 
-.hero::after {
-  position: absolute;
-  z-index: 0;
-  top: 63%;
-  left: 0;
-  width: 100%;
-  overflow: hidden;
-  color: #dce3d3;
-  content: 'GROW TOGETHER';
-  font-family: var(--serif);
-  font-size: clamp(48px, 10.5vw, 156px);
-  font-weight: 900;
-  letter-spacing: -0.06em;
-  line-height: 1;
-  text-align: center;
-  -webkit-text-stroke: 2.5px currentColor;
-  text-shadow: 6px 6px 0 rgba(33, 79, 56, 0.16);
-  transform: translateY(-50%) scaleX(1.27);
-  white-space: nowrap;
-  pointer-events: none;
-  user-select: none;
-}
-
 .heroCopy {
   position: relative;
   z-index: 1;
@@ -68,20 +45,21 @@
 
 .heroArt {
   position: relative;
-  z-index: 2;
+  z-index: 0;
   isolation: isolate;
   display: grid;
   min-height: 400px;
   place-items: center;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .heroArt img {
   position: relative;
-  width: 115%;
-  height: 390px;
+  width: 120%;
+  max-width: none;
+  height: 480px;
   object-fit: contain;
-  transform: rotate(-8deg) scale(1.03);
+  transform: rotate(-8deg) scale(1.12);
 }
 
 .story {
@@ -290,14 +268,6 @@
 }
 
 @media (max-width: 560px) {
-  .hero::after {
-    top: 65%;
-    font-size: clamp(32px, 9.5vw, 46px);
-    transform: translate(-50%, -50%) scaleX(1.06);
-    -webkit-text-stroke-width: 1.5px;
-    text-shadow: 3px 3px 0 rgba(33, 79, 56, 0.12);
-  }
-
   .hero {
     min-height: auto;
     grid-template-columns: 1fr;
@@ -318,7 +288,7 @@
     width: min(440px, calc(100vw - 48px));
     height: auto;
     max-width: none;
-    transform: translate(-50%, -50%) scale(1.08) rotate(-8deg);
+    transform: translate(-50%, -50%) scale(1.2) rotate(-8deg);
   }
 
   .story {
