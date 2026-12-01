@@ -1,4 +1,4 @@
-import { ArrowDownRight, ArrowRight, Leaf, Menu, X } from 'lucide-react'
+import { ArrowRight, Leaf, Menu, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
 import styles from './SiteLayout.module.css'
@@ -29,12 +29,6 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
 
   return (
     <>
-      <div className={`${styles.announcement} ${isHome ? styles.announcementHome : ''}`}>
-        <span>Good energy, growing everywhere.</span>
-        <Link to="/resources">
-          The latest from the field <ArrowDownRight size={13} />
-        </Link>
-      </div>
       <header className={`${styles.header} ${isHome ? styles.headerHome : ''} ${isHome && homeHeaderScrolled ? styles.headerHomeScrolled : ''}`}>
         <div className={`${styles.navbar} page-width`}>
           <Link className={styles.brand} to="/" onClick={closeMenu} aria-label="Root and Current home">

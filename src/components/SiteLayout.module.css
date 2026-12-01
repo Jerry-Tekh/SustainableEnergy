@@ -1,35 +1,3 @@
-.announcement {
-  display: flex;
-  min-height: 32px;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
-  background: #e9eddf;
-  color: #52624f;
-  font-size: 12px;
-  letter-spacing: 0.015em;
-}
-
-.announcement a {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  color: var(--green);
-  font-weight: 700;
-}
-
-.announcementHome {
-  position: relative;
-  z-index: 21;
-  border-bottom: 1px solid rgb(255 255 255 / 24%);
-  background: transparent;
-  color: rgb(255 255 255 / 88%);
-}
-
-.announcementHome a {
-  color: white;
-}
-
 .header {
   position: sticky;
   z-index: 20;
@@ -326,11 +294,6 @@
 }
 
 @media (max-width: 480px) {
-  .announcement {
-    gap: 7px;
-    font-size: 11px;
-  }
-
   .footerTop {
     grid-template-columns: 1fr;
     gap: 32px;

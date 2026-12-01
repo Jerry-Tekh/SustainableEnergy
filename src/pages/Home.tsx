@@ -3,7 +3,7 @@ import type { Variants } from 'framer-motion'
 import { ArrowRight, BatteryCharging, Building2, House, Leaf, Sprout, Sun, Wind } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import RevealSection from '../components/RevealSection'
-import greenEnergy from '../../greenEnergy.png'
+import heroGreenland from '../../heroGreenland.png'
 import wheat from '../../leave1-jukebox-bg-removed.png'
 import tomatoes from '../../fruit1-jukebox-bg-removed.png'
 import seedling from '../../plantgrow-jukebox-bg-removed.png'
@@ -30,14 +30,14 @@ export default function Home() {
   return (
     <>
       <RevealSection className={styles.hero}>
-        <img className={styles.heroImage} src={greenEnergy} alt="" aria-hidden="true" />
+        <img className={styles.heroImage} src={heroGreenland} alt="" aria-hidden="true" />
         <div className={styles.heroContent}>
           <div className={styles.heroCopy}>
-            <h1><span>Safe,</span><strong>Clean &amp;</strong><strong>Renewable</strong></h1>
-            <p>Bring clean power, efficient use and practical planning together for the places where people live, work and grow.</p>
+            <h1><span>Safe,</span><strong>Clean &amp; Renewable</strong></h1>
+            <p>Discover renewable energy that strengthens communities, supports everyday life and protects the places we call home.</p>
             <div className={styles.heroActions}>
-              <Link className={styles.heroPrimary} to="/solutions">Explore solutions <ArrowRight size={16} /></Link>
-              <Link className={styles.heroSecondary} to="/impact">Our approach <ArrowRight size={16} /></Link>
+              <Link className={styles.heroPrimary} to="/solutions">Explore clean energy <ArrowRight size={16} /></Link>
+              <Link className={styles.heroSecondary} to="/impact">See our impact <ArrowRight size={16} /></Link>
             </div>
           </div>
         </div>
