@@ -539,9 +539,19 @@
     font-size: clamp(48px, 12vw, 70px);
   }
 
+  .heroCopy h1 strong {
+    font-size: clamp(30px, 8.8vw, 42px);
+    letter-spacing: -0.085em;
+  }
+
   .heroCopy > p {
     max-width: 540px;
     font-size: 18px;
+  }
+
+  .heroCopy {
+    width: 100%;
+    min-width: 0;
   }
 
   .heroActions {
