@@ -19,8 +19,8 @@ export default function Impact() {
       <RevealSection className={`${styles.hero} page-width`}>
         <div className={styles.heroCopy}>
           <span className="eyebrow">Our impact, in the open</span>
-          <h1>Progress you can<br /><span>see and understand.</span></h1>
-          <p>Good intentions deserve good measurement. We believe the path to cleaner energy should be clear about what changed—and what still needs work.</p>
+          <h1>Show the change.<br /><span>Keep the proof.</span></h1>
+          <p>A cleaner energy story is stronger when people can see what changed, how it was measured, and what still needs work.</p>
           <Link className="button" to="/contact">Talk about your goals <ArrowRight size={15} /></Link>
         </div>
         <div className={styles.heroArt}>
@@ -40,7 +40,7 @@ export default function Impact() {
         <div className={styles.measureIntro}>
           <span className="eyebrow">A useful way to measure</span>
           <h2 className="section-heading">Measure the work.<br />Not just the headline.</h2>
-          <p className="section-copy">Impact is more than a single carbon number. A responsible view follows energy, emissions, resilience and local considerations—and makes the methods visible.</p>
+          <p className="section-copy">Impact is more than a single carbon number. Follow energy, emissions, reliability and local considerations, and make the method visible.</p>
           <Link className="arrow-link" to="/resources">Explore trusted research <ArrowRight size={15} /></Link>
         </div>
         <div className={styles.principleGrid}>
@@ -57,6 +57,19 @@ export default function Impact() {
               <div><h3>{title}</h3><p>{text}</p></div>
             </motion.article>
           ))}
+        </div>
+      </RevealSection>
+
+      <RevealSection className={`${styles.indicators} page-width`}>
+        <div className={styles.indicatorIntro}>
+          <span className="eyebrow">Look beyond one number</span>
+          <h2 className="section-heading">A useful record has more than one measure.</h2>
+        </div>
+        <div className={styles.indicatorList}>
+          <article><span>01</span><div><h3>Energy</h3><p>How much power is generated and used, and when does it happen?</p></div><span className={styles.indicatorTag}>kWh / MWh</span></article>
+          <article><span>02</span><div><h3>Emissions</h3><p>Which boundary and emissions factors were used to calculate the result?</p></div><span className={styles.indicatorTag}>Method shown</span></article>
+          <article><span>03</span><div><h3>Reliability</h3><p>How does the system perform when demand or weather changes?</p></div><span className={styles.indicatorTag}>Over time</span></article>
+          <article><span>04</span><div><h3>Local outcomes</h3><p>What changed for the people and place around the project?</p></div><span className={styles.indicatorTag}>In context</span></article>
         </div>
       </RevealSection>
 
@@ -80,7 +93,7 @@ export default function Impact() {
 
       <RevealSection className={`${styles.nextStep} page-width`}>
         <Leaf size={19} />
-        <h2>Make your next energy decision a better-informed one.</h2>
+        <h2>Make your next energy decision with better information.</h2>
         <Link className="arrow-link" to="/contact">Let’s get started <ArrowRight size={16} /></Link>
       </RevealSection>
     </>

@@ -8,6 +8,8 @@
 }
 
 .heroCopy {
+  position: relative;
+  z-index: 1;
   padding-left: 24px;
 }
 
@@ -21,7 +23,13 @@
 }
 
 .heroCopy h1 span {
-  color: #788276;
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: max-content;
+  max-width: 122%;
+  margin-left: clamp(12px, 2vw, 28px);
+  color: #7d8978;
   font-weight: 400;
 }
 
@@ -35,9 +43,25 @@
 
 .heroArt {
   position: relative;
+  z-index: 2;
+  isolation: isolate;
   display: grid;
   min-height: 400px;
   place-items: center;
+}
+
+.heroArt::before {
+  position: absolute;
+  z-index: -1;
+  top: 42%;
+  left: -18%;
+  color: #dce3d3;
+  content: 'POWER FROM PLACE';
+  font-family: var(--serif);
+  font-size: clamp(27px, 4vw, 56px);
+  font-weight: 800;
+  letter-spacing: -0.085em;
+  white-space: nowrap;
 }
 
 .heroArt img {
@@ -46,6 +70,53 @@
   width: 92%;
   height: 430px;
   object-fit: contain;
+}
+
+.checklist {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 68px;
+  padding-block: 35px 100px;
+}
+
+.checklistIntro {
+  position: sticky;
+  top: 120px;
+  align-self: start;
+}
+
+.checklistItems {
+  border-top: 1px solid var(--line);
+}
+
+.checklistItems article {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  gap: 17px;
+  padding: 21px 3px;
+  border-bottom: 1px solid var(--line);
+}
+
+.checklistItems article > span {
+  padding-top: 3px;
+  color: #78866f;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.checklistItems h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.checklistItems p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.7;
 }
 
 .options {
@@ -219,6 +290,20 @@
     padding-left: 0;
   }
 
+  .heroCopy h1 span {
+    width: auto;
+    max-width: 100%;
+  }
+
+  .checklist {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .checklistIntro {
+    position: static;
+  }
+
   .processInner,
   .faq {
     grid-template-columns: 1fr;
@@ -242,12 +327,13 @@
     margin-top: 4px;
   }
 
-  .artPanel {
-    inset: 8% 2% 5%;
-  }
-
   .heroArt img {
     height: 340px;
+  }
+
+  .heroArt::before {
+    left: -4%;
+    font-size: clamp(25px, 8vw, 40px);
   }
 
   .options {
@@ -266,6 +352,10 @@
 
   .process {
     padding-block: 60px;
+  }
+
+  .checklist {
+    padding-block: 10px 70px;
   }
 
   .faq {

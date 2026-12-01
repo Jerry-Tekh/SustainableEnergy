@@ -79,7 +79,7 @@ export default function Contact() {
         <div className={styles.nextStepList}>
           <article><span>01</span><div><h3>Name what matters</h3><p>Cost, reliability, emissions or resilience: start with the outcomes you care about.</p></div></article>
           <article><span>02</span><div><h3>Understand your site</h3><p>Usage patterns, local resources and grid access all shape the options available.</p></div></article>
-          <article><span>03</span><div><h3>Compare the trade-offs</h3><p>Look at operating needs and assumptions alongside the technology itself.</p></div></article>
+          <article><span>03</span><div><h3>Compare the trade offs</h3><p>Look at operating needs and assumptions alongside the technology itself.</p></div></article>
         </div>
       </RevealSection>
     </>

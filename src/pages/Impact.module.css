@@ -8,6 +8,8 @@
 }
 
 .heroCopy {
+  position: relative;
+  z-index: 1;
   padding-left: 24px;
 }
 
@@ -21,7 +23,13 @@
 }
 
 .heroCopy h1 span {
-  color: #788276;
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: max-content;
+  max-width: 122%;
+  margin-left: clamp(12px, 2vw, 28px);
+  color: #7d8978;
   font-weight: 400;
 }
 
@@ -35,10 +43,25 @@
 
 .heroArt {
   position: relative;
+  z-index: 2;
+  isolation: isolate;
   display: grid;
   min-height: 400px;
   place-items: center;
-  overflow: hidden;
+}
+
+.heroArt::before {
+  position: absolute;
+  z-index: -1;
+  top: 42%;
+  left: -18%;
+  color: #dce3d3;
+  content: 'PROGRESS, IN VIEW';
+  font-family: var(--serif);
+  font-size: clamp(27px, 4vw, 56px);
+  font-weight: 800;
+  letter-spacing: -0.085em;
+  white-space: nowrap;
 }
 
 .heroArt img {
@@ -89,6 +112,64 @@
 
 .measureIntro .arrow-link {
   margin-top: 24px;
+}
+
+.indicators {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: start;
+  gap: 68px;
+  padding-block: 10px 100px;
+}
+
+.indicatorIntro {
+  position: sticky;
+  top: 120px;
+}
+
+.indicatorList {
+  border-top: 1px solid var(--line);
+}
+
+.indicatorList article {
+  display: grid;
+  grid-template-columns: 38px 1fr auto;
+  align-items: start;
+  gap: 16px;
+  padding: 19px 3px;
+  border-bottom: 1px solid var(--line);
+}
+
+.indicatorList article > span:first-child {
+  padding-top: 3px;
+  color: #78866f;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.indicatorList h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.indicatorList p {
+  margin: 7px 0 0;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.indicatorList .indicatorTag {
+  align-self: center;
+  padding: 7px 10px;
+  border: 1px solid #dfe5da;
+  border-radius: 999px;
+  color: #61715d;
+  font-size: 12px;
+  white-space: nowrap;
 }
 
 .principleGrid {
@@ -236,6 +317,21 @@
     padding-left: 0;
   }
 
+  .heroCopy h1 span {
+    width: auto;
+    max-width: 100%;
+  }
+
+  .indicators {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding-bottom: 70px;
+  }
+
+  .indicatorIntro {
+    position: static;
+  }
+
   .measure {
     grid-template-columns: 1fr;
     gap: 38px;
@@ -257,6 +353,11 @@
     min-height: 300px;
   }
 
+  .heroArt::before {
+    left: -4%;
+    font-size: clamp(25px, 8vw, 40px);
+  }
+
   .heroArt img {
     height: 320px;
   }
@@ -271,6 +372,16 @@
 
   .principleGrid {
     grid-template-columns: 1fr;
+  }
+
+  .indicatorList article {
+    grid-template-columns: 30px 1fr;
+    gap: 10px;
+  }
+
+  .indicatorList .indicatorTag {
+    grid-column: 2;
+    justify-self: start;
   }
 
   .principle {

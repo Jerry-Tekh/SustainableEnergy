@@ -34,7 +34,7 @@ const resources: {
   {
     kind: 'Data',
     title: 'Energy Efficiency Progress Tracker',
-    summary: 'Explore how energy-efficiency progress is measured across regions and sectors with the IEA’s data explorer.',
+    summary: 'Explore how energy efficiency is measured across regions and sectors with the IEA data explorer.',
     source: 'International Energy Agency',
     date: 'Data explorer',
     url: 'https://www.iea.org/data-and-statistics/data-tools/energy-efficiency-progress-tracker',
@@ -42,7 +42,7 @@ const resources: {
   {
     kind: 'Data',
     title: 'Renewable Electricity Progress Tracker',
-    summary: 'Follow renewable electricity developments and country ambitions using the IEA’s progress-tracking data.',
+    summary: 'Follow renewable electricity developments and country ambitions using the IEA progress tracker.',
     source: 'International Energy Agency',
     date: 'Data explorer',
     url: 'https://www.iea.org/data-and-statistics/data-tools/renewable-electricity-progress-tracker',
@@ -52,7 +52,7 @@ const resources: {
     title: 'What belongs in a practical energy plan?',
     summary: 'A project checklist from Root & Current: begin with energy use, test efficiency options, then compare generation, storage and delivery needs.',
     source: 'Root & Current field guide',
-    date: 'A 5-minute read',
+    date: 'Five minute read',
     url: '/solutions',
   },
 ]
@@ -71,8 +71,8 @@ export default function Resources() {
       <RevealSection className={`${styles.hero} page-width`}>
         <div className={styles.heroCopy}>
           <span className="eyebrow">Field notes & useful reading</span>
-          <h1>Good questions<br /><span>make better energy.</span></h1>
-          <p>Research, data and plain-language starting points for everyone building a cleaner energy future.</p>
+          <h1>Follow the source.<br /><span>Understand the shift.</span></h1>
+          <p>Research, data and clear starting points for everyone building a cleaner energy future.</p>
         </div>
         <div className={styles.heroArt}>
           <img src={wheat} alt="Golden wheat, a symbol of sustainable growing" />

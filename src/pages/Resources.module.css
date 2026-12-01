@@ -8,6 +8,8 @@
 }
 
 .heroCopy {
+  position: relative;
+  z-index: 1;
   padding-left: 24px;
 }
 
@@ -21,7 +23,13 @@
 }
 
 .heroCopy h1 span {
-  color: #788276;
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: max-content;
+  max-width: 122%;
+  margin-left: clamp(12px, 2vw, 28px);
+  color: #7d8978;
   font-weight: 400;
 }
 
@@ -35,9 +43,25 @@
 
 .heroArt {
   position: relative;
+  z-index: 2;
+  isolation: isolate;
   display: grid;
   min-height: 360px;
   place-items: center;
+}
+
+.heroArt::before {
+  position: absolute;
+  z-index: -1;
+  top: 42%;
+  left: -18%;
+  color: #dce3d3;
+  content: 'FIELD TO FUTURE';
+  font-family: var(--serif);
+  font-size: clamp(27px, 4vw, 54px);
+  font-weight: 800;
+  letter-spacing: -0.085em;
+  white-space: nowrap;
 }
 
 .heroArt > img {
@@ -261,6 +285,11 @@
     padding-left: 0;
   }
 
+  .heroCopy h1 span {
+    width: auto;
+    max-width: 100%;
+  }
+
   .resourceGrid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -281,6 +310,11 @@
 
   .heroArt {
     min-height: 290px;
+  }
+
+  .heroArt::before {
+    left: -4%;
+    font-size: clamp(24px, 8vw, 40px);
   }
 
   .heroArt > img {

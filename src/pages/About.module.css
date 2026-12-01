@@ -8,6 +8,8 @@
 }
 
 .heroCopy {
+  position: relative;
+  z-index: 1;
   padding-left: 24px;
 }
 
@@ -21,7 +23,13 @@
 }
 
 .heroCopy h1 span {
-  color: #788276;
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: max-content;
+  max-width: 122%;
+  margin-left: clamp(12px, 2vw, 28px);
+  color: #7d8978;
   font-weight: 400;
 }
 
@@ -35,10 +43,26 @@
 
 .heroArt {
   position: relative;
+  z-index: 2;
+  isolation: isolate;
   display: grid;
   min-height: 400px;
   place-items: center;
   overflow: hidden;
+}
+
+.heroArt::before {
+  position: absolute;
+  z-index: -1;
+  top: 42%;
+  left: -18%;
+  color: #dce3d3;
+  content: 'GROW TOGETHER';
+  font-family: var(--serif);
+  font-size: clamp(27px, 4vw, 54px);
+  font-weight: 800;
+  letter-spacing: -0.085em;
+  white-space: nowrap;
 }
 
 .heroArt img {
@@ -93,6 +117,51 @@
   margin-top: 24px;
 }
 
+.offerings {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 68px;
+  padding-block: 85px 15px;
+}
+
+.offeringsIntro {
+  align-self: start;
+}
+
+.offeringsList {
+  border-top: 1px solid var(--line);
+}
+
+.offeringsList article {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  gap: 17px;
+  padding: 20px 3px;
+  border-bottom: 1px solid var(--line);
+}
+
+.offeringsList article > span {
+  padding-top: 3px;
+  color: #78866f;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.offeringsList h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.offeringsList p {
+  margin: 7px 0 0;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
 .values {
   display: grid;
   grid-template-columns: 0.8fr 1.2fr;
@@ -109,9 +178,8 @@
 .valueCard {
   min-height: 180px;
   padding: 19px;
-  border: 1px solid #e3e7dd;
-  border-radius: 15px;
-  background: #fbfcf8;
+  border-top: 1px solid #dfe5da;
+  background: transparent;
 }
 
 .valueCard:last-child {
@@ -124,8 +192,8 @@
   width: 36px;
   height: 36px;
   place-items: center;
-  border-radius: 11px;
-  background: #e8eedc;
+  border-radius: 0;
+  background: transparent;
   color: var(--green);
 }
 
@@ -192,8 +260,14 @@
     padding-left: 0;
   }
 
+  .heroCopy h1 span {
+    width: auto;
+    max-width: 100%;
+  }
+
   .storyInner,
-  .values {
+  .values,
+  .offerings {
     grid-template-columns: 1fr;
     gap: 35px;
   }
@@ -215,6 +289,11 @@
     min-height: 290px;
   }
 
+  .heroArt::before {
+    left: -4%;
+    font-size: clamp(25px, 8vw, 40px);
+  }
+
   .heroArt img {
     height: 320px;
   }
@@ -225,6 +304,11 @@
 
   .values {
     padding-block: 65px;
+  }
+
+  .offerings {
+    gap: 28px;
+    padding-block: 60px 10px;
   }
 
   .valueGrid {
