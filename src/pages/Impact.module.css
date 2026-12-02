@@ -2,16 +2,18 @@
   position: relative;
   isolation: isolate;
   display: grid;
-  min-height: 475px;
-  grid-template-columns: 1fr 0.92fr;
+  min-height: 480px;
+  grid-template-columns: 1fr;
   align-items: center;
   gap: 25px;
   padding-block: 35px 45px;
+  overflow: hidden;
 }
 
 .heroCopy {
   position: relative;
   z-index: 1;
+  max-width: 760px;
   padding-left: 24px;
 }
 
@@ -41,26 +43,6 @@
   color: var(--muted);
   font-size: 20px;
   line-height: 1.75;
-}
-
-.heroArt {
-  position: relative;
-  z-index: 0;
-  isolation: isolate;
-  display: grid;
-  min-height: 400px;
-  place-items: center;
-  overflow: visible;
-}
-
-.heroArt img {
-  position: relative;
-  z-index: 1;
-  width: 100%;
-  max-width: none;
-  height: 480px;
-  object-fit: contain;
-  transform: scale(1.1);
 }
 
 .promise {
@@ -336,25 +318,10 @@
 
 @media (max-width: 580px) {
   .hero {
-    min-height: auto;
+    min-height: 0;
     grid-template-columns: 1fr;
     gap: 0;
-    padding: 36px 24px 26px;
-  }
-
-  .heroArt {
-    min-height: 0;
-    height: clamp(260px, 76vw, 300px);
-  }
-
-  .heroArt img {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: min(440px, calc(100vw - 48px));
-    height: auto;
-    max-width: none;
-    transform: translate(-50%, -50%) scale(1.25);
+    padding: 36px 24px 52px;
   }
 
   .promiseInner {

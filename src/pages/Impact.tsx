@@ -2,8 +2,6 @@ import { motion } from 'framer-motion'
 import { ArrowRight, BarChart3, CircleCheck, Leaf, Scale, Sprout } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import RevealSection from '../components/RevealSection'
-import leaves from '../../brabuary-jukebox-bg-removed.png'
-import wheat from '../../riceleaf-jukebox-bg-removed.png'
 import styles from './Impact.module.css'
 
 const principles = [
@@ -22,9 +20,6 @@ export default function Impact() {
           <h1>Show the change.<br /><span>Keep the proof.</span></h1>
           <p>A cleaner energy story is stronger when people can see what changed, how it was measured, and what still needs work.</p>
           <Link className="button" to="/contact">Talk about your goals <ArrowRight size={15} /></Link>
-        </div>
-        <div className={styles.heroArt}>
-          <img src={leaves} alt="Tomato vines with green and ripe tomatoes" />
         </div>
       </RevealSection>
 

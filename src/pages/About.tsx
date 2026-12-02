@@ -2,7 +2,6 @@ import { motion } from 'framer-motion'
 import { ArrowRight, Compass, HeartHandshake, Leaf, Sparkles } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import RevealSection from '../components/RevealSection'
-import tomatoes from '../../fruit1-jukebox-bg-removed.png'
 import styles from './About.module.css'
 
 const values = [
@@ -26,9 +25,6 @@ export default function About() {
           <h1>Rooted in place.<br /><span>Ready for change.</span></h1>
           <p>Root & Current is an energy guide focused on sustainability, clear choices and a connection to the places people call home.</p>
           <Link className="button" to="/contact">Come say hello <ArrowRight size={15} /></Link>
-        </div>
-        <div className={styles.heroArt}>
-          <img src={tomatoes} alt="Green and ripe tomatoes on a vine" />
         </div>
       </RevealSection>
 

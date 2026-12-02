@@ -2,7 +2,7 @@
 
 Root & Current is a guide to making sense of sustainable energy. It brings practical information about clean energy options, planning a project, measuring progress and finding reliable research into one place.
 
-Visit the live site: https://sustainable-green--energy.vercel.app
+Visit the live site: https://sustainable-green-energy.vercel.app/
 
 ## What is here
 

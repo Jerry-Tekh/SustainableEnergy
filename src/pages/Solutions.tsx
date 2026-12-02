@@ -2,7 +2,6 @@ import { motion } from 'framer-motion'
 import { ArrowDown, ArrowRight, BatteryCharging, CircleHelp, Leaf, Sun, Waves, Wind, Zap } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import RevealSection from '../components/RevealSection'
-import corn from '../../corn-jukebox-bg-removed.png'
 import styles from './Solutions.module.css'
 
 const options = [
@@ -29,9 +28,6 @@ export default function Solutions() {
           <h1>Make energy fit.<br /><span>Start with place.</span></h1>
           <p>Every place has a different energy story. Look at what the site needs, then find the right mix of power, efficiency and storage.</p>
           <a className="button" href="#energy-options">Explore energy options <ArrowDown size={15} /></a>
-        </div>
-        <div className={styles.heroArt}>
-          <img src={corn} alt="Golden corn and green leaves" />
         </div>
       </RevealSection>
 
