@@ -2,6 +2,7 @@ import { motion } from 'framer-motion'
 import { ArrowRight, BarChart3, CircleCheck, Leaf, Scale, Sprout } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import RevealSection from '../components/RevealSection'
+import wheat from '../../riceleaf-jukebox-bg-removed.png'
 import styles from './Impact.module.css'
 
 const principles = [
